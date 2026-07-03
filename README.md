@@ -5,9 +5,9 @@ Overview
 This repository contains a parameterized, synthesizable Verilog implementation of a sequential accumulator-style ALU (migrated from a Logisim example and extended). The ALU supports signed arithmetic, unsigned carry detection, a combinational barrel shifter, and runs as a sequential accumulator that latches results on a clock edge.
 
 Repository contents
-- `accumulator_alu.v` — Top-level Verilog module. Parameterized `WIDTH` (default 8) and `OP_WIDTH`.
-- `accumulator_alu_tb.v` — Testbench that exercises key operations and checks flags.
-- `LICENSE` — MIT License for this repository.
+- `accumulator_alu.v` -> Top-level Verilog module. Parameterized `WIDTH` (default 8) and `OP_WIDTH`.
+- `accumulator_alu_tb.v` -> Testbench that exercises key operations and checks flags.
+- `LICENSE` -> MIT License for this repository.
 
 Features
 - Parameterized datapath width via `WIDTH`.
@@ -16,10 +16,10 @@ Features
 - Sequential accumulator register with `clk` and active-low async reset `rst_n`.
 
 Opcodes
-- `MOV` — load `in_data` into accumulator.
-- `ADD`, `SUB` — arithmetic (produce `C` and `V`).
-- `AND`, `OR`, `XOR` — bitwise operations.
-- `LSL`, `LSR`, `ASR` — shifts by `shamt`.
+- `MOV` -> load `in_data` into accumulator.
+- `ADD`, `SUB` -> arithmetic (produce `C` and `V`).
+- `AND`, `OR`, `XOR` -> bitwise operations.
+- `LSL`, `LSR`, `ASR` -> shifts by `shamt`.
 
 Requirements
 - Icarus Verilog (`iverilog`, `vvp`) for simulation. On Windows, Chocolatey is convenient:
